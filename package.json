@@ -23,7 +23,6 @@
     "build": "tsdown",
     "clean": "rm -rf coverage dist docs",
     "docs": "vite build",
-    "docs:watch": "vite",
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
     "lint:package": "publint",
@@ -31,9 +30,10 @@
     "lint:types": "npx @arethetypeswrong/cli --pack",
     "prepare": "husky",
     "prepublishOnly": "npm run build && npm run lint && npm run lint:tsc && npm run test:ci",
+    "start": "vite",
     "test": "vitest run",
     "test:ci": "CI=true npm test -- --color --coverage",
-    "test:watch": "vitest --coverage.enabled=false"
+    "test:watch": "vitest"
   },
   "repository": {
     "type": "git",
